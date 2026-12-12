@@ -111,13 +111,13 @@
         "CTFHub": 51,
         "Pikachu": 47,
         "SQLi-Labs": 0,
-        "Upload-Labs": 0,
+        "Upload-Labs": 1,
         "DVWA": 0,
         "Burp-Labs": 0,
         "RCE-Labs": 0,
         "单点靶场": 0
       },
-      "total": 128
+      "total": 129
     },
     {
       "name": "路博雄",
@@ -562,5 +562,5 @@
       "total": 0
     }
   ],
-  "last_updated": "2026-12-11 14:30:21"
+  "last_updated": "2026-12-12 14:20:54"
 }
